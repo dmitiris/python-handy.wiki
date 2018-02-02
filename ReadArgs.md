@@ -1,7 +1,7 @@
 readargs(args, arg_structure) function.<br>
-* args - a list of arguments, e.g. <i>argv</i>
-* arg_structure - a dictionary describing what arguments we are expecting and how. Example:<br>
-    arg_structure = {
+* _args_ - a list of arguments, argument and value should be separated with '=', e.g. `['readargs.py', '-a', '--file=new.file']`
+* _arg_structure_ - a dictionary describing what arguments we are expecting and how. Example:<br>
+<pre>    arg_structure = {
         0 : {
             "names": ['-a', '--auto', '--automatic'],
             "default": False,
@@ -15,5 +15,5 @@ readargs(args, arg_structure) function.<br>
             "type": 'str'
         }
     }
-
-whatever
+</pre>
+Returns a list of values, e.g. `[True, 'new.file']`
